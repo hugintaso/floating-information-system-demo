@@ -1,0 +1,11 @@
+搬入口に9:00集合。
+
+[[FIS:RELATED_INFO:BEGIN:v1]]
+関連資料
+1. 会場の設営手順
+   理由: プロジェクト一致 / キーワード: 設営・会場
+   https://example.org/runbook
+2. 展示スペースの配置図
+   理由: プロジェクト一致 / キーワード: 設営
+   https://example.org/layout
+[[FIS:RELATED_INFO:END:v1]]

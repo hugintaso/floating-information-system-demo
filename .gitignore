@@ -1,0 +1,6 @@
+.env
+.env.*
+.clasp.json
+.clasprc.json
+appsscript.json
+node_modules/
