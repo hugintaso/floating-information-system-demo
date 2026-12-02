@@ -44,7 +44,7 @@
 
 ## 専用カレンダーで書き込みを試す場合
 
-Calendarへの書込みは既定では無効です。プレビューだけで使えます。反映を試す場合に限り、本人だけが見られる専用カレンダーのIDを `FIS_TEST_CALENDAR_ID`、タイトルが `[FIS TEST] ` から始まる招待者なし・繰り返しなしの検証イベントIDを `FIS_TEST_EVENT_ID` として指定し、`FIS_ENABLE_CALENDAR_WRITE=true` を設定します。メニューから内容を確認・承認した場合だけ、その1件の説明欄を更新します。
+Calendarへの書込みは既定では無効です。プレビューだけで使えます。反映を試す場合に限り、共有していない検証用カレンダーのIDを `FIS_TEST_CALENDAR_ID`、タイトルが `[FIS TEST] ` から始まる招待者なし・繰り返しなしの検証イベントIDを `FIS_TEST_EVENT_ID` として指定し、`FIS_ENABLE_CALENDAR_WRITE=true` を設定します。メニューから内容を確認・承認した場合だけ、その1件の説明欄を更新します。
 
 [カレンダー検証用マニフェスト](../apps-script/appsscript.calendar.example.json)には、現在の実装に必要な [Google Calendar の読み書き権限](https://developers.google.com/apps-script/reference/calendar/calendar-event) を含めています。この権限自体は検証予定1件に限定されません。操作対象は、コード側で副カレンダーと検証予定のID、予定の所有者・タイトル・招待者なし・繰り返しなしを照合して制限します。Notionの外部通信権限は追加しません。
 

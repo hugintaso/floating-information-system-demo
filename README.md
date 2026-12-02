@@ -25,4 +25,4 @@ node --test
 - [GAS連携](apps-script/SurfacingAdapter.gs)：Notionからの読み取り、失敗時に旧索引を保持するSheets更新、予定説明欄のプレビュー、検証予定1件だけへの明示反映。
 - [設定手順](docs/setup.md)・[利用できる機能](docs/scope.md)。
 
-非公開の検証環境で、Notionから架空資料を取得してSheetsに索引化し、絞り込んだ資料を検証用のGoogleカレンダー予定に書き込んで読み戻しました。[検証記録](docs/verification.md)に、実際に確認した操作と模擬テストの範囲を分けて記載しています。
+検証環境で、Notionから架空資料を取得してSheetsに索引化し、絞り込んだ資料を検証用のGoogleカレンダー予定に書き込んで読み戻しました。[検証記録](docs/verification.md)に、実際に確認した操作と模擬テストの範囲を分けて記載しています。
